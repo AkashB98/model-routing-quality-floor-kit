@@ -1,0 +1,84 @@
+{
+  "headline": {
+    "cheapest_first_failing_classes": [
+      "coding",
+      "reasoning"
+    ],
+    "cheapest_first_overall_floor_pass": true,
+    "cheapest_first_per_class_floor_pass": false,
+    "lesson": "An overall quality floor can pass while a task class fails; enforce the floor per task class."
+  },
+  "latency_sla_ms": 2000,
+  "n_tasks": 1000,
+  "note": "Synthetic data only; fictional models; deterministic (seeded).",
+  "policies": {
+    "cascade": {
+      "calls": 1599,
+      "correct": 956,
+      "cost_per_correct_usd": 0.010003,
+      "failing_classes": [],
+      "latency_pass": true,
+      "latency_sla_ms": 2000,
+      "latency_violations": 0,
+      "overall_floor_pass": true,
+      "overall_quality": 0.956,
+      "per_class_floor_pass": true,
+      "per_class_quality": {
+        "coding": 0.9415,
+        "extraction": 0.9776,
+        "reasoning": 0.8868,
+        "summarization": 0.9764
+      },
+      "policy": "cascade",
+      "tasks": 1000,
+      "total_cost_usd": 9.563
+    },
+    "cheapest-first": {
+      "calls": 1000,
+      "correct": 833,
+      "cost_per_correct_usd": 0.002401,
+      "failing_classes": [
+        "coding",
+        "reasoning"
+      ],
+      "latency_pass": true,
+      "latency_sla_ms": 2000,
+      "latency_violations": 0,
+      "overall_floor_pass": true,
+      "overall_quality": 0.833,
+      "per_class_floor_pass": false,
+      "per_class_quality": {
+        "coding": 0.7979,
+        "extraction": 0.9384,
+        "reasoning": 0.5786,
+        "summarization": 0.8649
+      },
+      "policy": "cheapest-first",
+      "tasks": 1000,
+      "total_cost_usd": 2.0
+    },
+    "quality-floor-constrained": {
+      "calls": 1000,
+      "correct": 883,
+      "cost_per_correct_usd": 0.004623,
+      "failing_classes": [],
+      "latency_pass": true,
+      "latency_sla_ms": 2000,
+      "latency_violations": 0,
+      "overall_floor_pass": true,
+      "overall_quality": 0.883,
+      "per_class_floor_pass": true,
+      "per_class_quality": {
+        "coding": 0.867,
+        "extraction": 0.9384,
+        "reasoning": 0.8113,
+        "summarization": 0.8649
+      },
+      "policy": "quality-floor-constrained",
+      "tasks": 1000,
+      "total_cost_usd": 4.082
+    }
+  },
+  "quality_floor": 0.8,
+  "seed": 42
+}
